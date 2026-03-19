@@ -1,0 +1,64 @@
+name: Feature Request
+description: Propose a new capability or a meaningful improvement.
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for new capabilities, workflow improvements, and larger changes that need alignment.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the proposed change in one or two sentences.
+      placeholder: A short description of the requested feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Or Opportunity
+      description: What problem are we solving or what opportunity are we addressing
+      placeholder: Describe the current limitation, friction, or missing capability.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Approach
+      description: Describe the preferred solution or direction.
+      placeholder: Explain the expected behavior, workflow, or design.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope And Impact
+      description: What systems, users, or repositories would be affected
+      placeholder: Note affected areas, migration concerns, or operational impact.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Note any other options that were considered.
+      placeholder: Describe rejected options or tradeoffs if they are known.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Add links, mockups, references, or related work.
+      placeholder: Supporting material, examples, screenshots, or related issues.
+    validations:
+      required: false
